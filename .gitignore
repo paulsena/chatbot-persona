@@ -1,0 +1,28 @@
+# Secrets
+.secrets.md
+.env
+
+# Python
+venv/
+lora-env/
+__pycache__/
+*.pyc
+.python-version
+
+# Data exports (contains personal chat history)
+data/
+
+# ML artifacts
+persona-lora/
+persona-gguf/
+chroma_data/
+*.gguf
+*.bin
+*.safetensors
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

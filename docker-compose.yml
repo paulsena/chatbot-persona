@@ -1,0 +1,6 @@
+services:
+  chat-analytics:
+    image: mlomb/chat-analytics:latest
+    ports:
+      - 1234:80
+    restart: unless-stopped
